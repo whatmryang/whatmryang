@@ -13,7 +13,7 @@
 | IT 运维外包与服务器托管 | [www.jyops.cn/ops.html](https://www.jyops.cn/ops.html) | Windows / Linux / 国产化服务器托管、故障急救、MySQL / 达梦数据库救援、等保 2.0 整改陪跑 |
 | 大模型私有化部署与 AI 落地 | [www.jyops.cn/ai.html](https://www.jyops.cn/ai.html) | DeepSeek / Qwen 本地化部署（Ollama / vLLM / Dify）、LoRA 微调、企业知识库 RAG、智能体定制 |
 | 软件定制开发 | [www.jyops.cn/dev.html](https://www.jyops.cn/dev.html) | Web 管理系统、微信小程序、Windows 桌面工具与自动化开发，开发 + 部署 + 运维一体 |
-| AibotOps 智能运维平台 | [www.jyops.cn/products/aibotops.html](https://www.jyops.cn/products/aibotops.html) | AI 驱动的一体化运维平台，40+ 功能模块，Apache-2.0 开源社区版免费 |
+| AibotOps 智能运维平台 | [www.jyops.cn/products/aibotops.html](https://www.jyops.cn/products/aibotops.html) | 社区版内测中，源码尚未公开。专业版与企业版支持私有化部署。[查看三版功能对比](https://github.com/whatmryang/whatmryang/blob/main/AibotOps-editions.md) |
 | 自研产品矩阵 | [www.jyops.cn/products.html](https://www.jyops.cn/products.html) | AibotOps / Aibot Video（AI 电商视频生产）/ AibotDRM（音视频加密授权） |
 
 ## 精选真实故障排查实录（脱敏）
