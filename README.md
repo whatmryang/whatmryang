@@ -4,7 +4,7 @@
 
 - 官方网站：[https://www.jyops.cn/](https://www.jyops.cn/)
 - 案例与技术文章：[https://www.jyops.cn/news/](https://www.jyops.cn/news/)
-- 联系邮箱：`contact@cnaibot.com`
+- 联系邮箱：[whatmryang@gmail.com](mailto:whatmryang@gmail.com)
 
 ## 核心服务
 
